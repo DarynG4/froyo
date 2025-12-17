@@ -29,4 +29,6 @@ function flavorCount(userFlavors) {
   return userOrder;
 }
 
-console.log(flavorCount(userFlavors));
+const userOrder = flavorCount(userFlavors); //defining userOrder object
+console.log(userOrder);
+console.table(userOrder); //prints userOrder object as a fancy table
