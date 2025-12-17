@@ -11,3 +11,22 @@ const userFlavors = userAnswer.split(",");
 use console.log(typeof userFlavors); to return the type of variable userFlavors is
 this returns 'object' which is correct as arrays are a type of object in Javascript
 */
+
+/**
+ * This function counts how many of each flavor the user has entered
+ * @param {userFlavors[]} array of flavors the user has entered
+ * @returns {{flavor: number}} an object containing the count of each flavor in userFlavors
+ */
+function flavorCount(userFlavors) {
+  const userOrder = {}; //empty object to track flavor count
+  for (const flavor of userFlavors) {
+    if (flavor in userOrder) {
+      userOrder[flavor] += 1; //adds to the count by 1 if the flavor is already within the object
+    } else {
+      userOrder[flavor] = 1; //initializes a value of 1 for flavors not already added to the object
+    }
+  }
+  return userOrder;
+}
+
+console.log(flavorCount(userFlavors));
