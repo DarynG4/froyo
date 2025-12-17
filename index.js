@@ -5,4 +5,9 @@ const userAnswer =
 //   "What froyo flavor(s) would you like? (Comma-separated please): French Vanilla, Oregon Strawberry, Dutch Chocolate, Espresso Chip, Cookies & Cream, Peaches & Cream, Sweet Cream, Key Lime, White Chocolate Raspberry, Caramel Swirl, Wild Blueberry, Alphonso Mango"
 // );
 
-console.log(userAnswer);
+const userFlavors = userAnswer.split(",");
+/*
+.split puts the new separated strings into an array
+use console.log(typeof userFlavors); to return the type of variable userFlavors is
+this returns 'object' which is correct as arrays are a type of object in Javascript
+*/
